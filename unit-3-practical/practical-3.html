@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Card</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1a5276;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 70vh;
+        }
+
+        .student-card {
+            background-color: white;
+            width: 300px;
+            padding: 25px;
+            margin: 20px;
+            border: 2px solid #3498db;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 10px #aaa;
+            transition: 0.3s;
+        }
+
+        .student-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px #888;
+        }
+
+        .student-card img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 3px solid #3498db;
+        }
+
+        h2 {
+            color: #2874a6;
+        }
+
+        p {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .student-card {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Information</h1>
+
+    <div class="container">
+
+        <div class="student-card">
+
+            <img src="profile.jpeg"
+                 alt="Student Photograph"
+                 width="120" height="140">
+
+            <h2>Ayush Kumar</h2>
+
+            <p><b>E.R.P:</b> RU-26-01627</p>
+            <p><b>Course:</b> B. Tech</p>
+            <p><b>Semester:</b> 1st Semester</p>
+            <p><b>College:</b> Rungta International Skill University</p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+
