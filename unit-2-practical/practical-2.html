@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #c991be;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #24527a;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 9px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .submit {
+            background-color: #24527a;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>RUVERSE 2026</h1>
+
+    <p>Welcome to our annual college fest!
+       Register now to participate in exciting events.</p>
+
+    <form>
+
+        <label>Participant Name:</label>
+        <input type="text" name="name"
+               placeholder="Enter your name" required>
+
+        <label>Email Address:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"
+               pattern="[0-9]{10}"
+               placeholder="10-digit phone number" required>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+
+        <label>Event Category:</label>
+        <select name="category" required>
+            <option value="">Select Event</option>
+            <option value="Dance">Dance</option>
+            <option value="Singing">Singing</option>
+            <option value="Coding">Coding</option>
+            <option value="Sports">Sports</option>
+        </select>
+
+        <br><br>
+
+        <input type="checkbox" name="terms" required>
+        I accept the terms and conditions.
+
+        <br>
+
+        <button type="submit" class="submit">
+            Submit
+        </button>
+
+        <button type="reset">
+            Reset
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
